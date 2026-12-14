@@ -16,8 +16,8 @@
     "node": ">=20.10"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "playwright": "^1.65.1",
+    "@types/node": "^26.6.12",
+    "playwright": "^1.66.0",
     "typescript": "^7.0.2"
   },
   "files": [
